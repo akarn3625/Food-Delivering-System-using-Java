@@ -1,0 +1,10 @@
+vendor1,1,Momo,200,Yes
+vendor1,2,Chowmein,120,Yes
+vendor2,1,Dai ko Momo,300,Yes
+vendor2,2,Chowmein,150,Yes
+vendor1,3,FirePizza,450,Yes
+vendor1,4,IcePizza,450,Yes
+vendor1,5,ItalianIceCream,999,Yes
+vendor2,3,Thenthuk,250,Yes
+vendor2,4,PanCakes,500,Yes
+vendor1,6,Aesthetic Buff Momo,180,Yes

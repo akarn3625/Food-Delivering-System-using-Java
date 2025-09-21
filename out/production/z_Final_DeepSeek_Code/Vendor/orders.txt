@@ -1,0 +1,26 @@
+vendor1,1740887483695,customer2,Delivery,ItalianIceCream x1,1099.0,Delivered,1740887483695
+vendor1,1740888711906_0,customer1,Dine-in,Momo x3,600.0,Delivered,1740888711906
+vendor1,1740890151581_0,customer2,Dine-in,ItalianIceCream x1,999.0,Delivered,1740890151581
+vendor2,1740890151581_2,customer2,Dine-in,Thenthuk x3,750.0,Delivered,1740890151581
+vendor1,1740890151581_3,customer2,Dine-in,Chowmein x2,240.0,Delivered,1740890151581
+vendor2,1740891804429_0,customer1,Dine-in,PanCakes x1,500.0,Ready for Pickup,1740891804429
+vendor2,1740891804429_1,customer1,Dine-in,Thenthuk x1,250.0,Delivered,1740891804429
+vendor1,1740891804429_2,customer1,Dine-in,ItalianIceCream x1,999.0,Delivered,1740891804429
+vendor1,1740891804429_3,customer1,Dine-in,IcePizza x1,450.0,Cancelled,1740891804429
+vendor1,1740891804429_4,customer1,Dine-in,FirePizza x1,450.0,Cancelled,1740891804429
+vendor2,1740891804429_5,customer1,Dine-in,Chowmein x1,150.0,Cancelled,1740891804429
+vendor2,1740891804429_6,customer1,Dine-in,Dai ko Momo x1,300.0,Cancelled,1740891804429
+vendor1,1740891804429_7,customer1,Dine-in,Chowmein x1,120.0,Accepted,1740891804429
+vendor1,1740896615454_0,customer3,Dine-in,ItalianIceCream x10,9990.0,Ready for Pickup,1740896615454
+vendor1,1740896615454_1,customer3,Dine-in,ItalianIceCream x10,9990.0,Ready for Pickup,1740896615454
+vendor1,1740901885596_0,customer2,Delivery +100 credits,Chowmein x1,220.0,Accepted,1740901885596
+vendor1,1740914673970_0,customer1,Dine-in,FirePizza x1,450.0,Pending,1740914673970
+vendor1,1740914673970_1,customer1,Dine-in,IcePizza x1,450.0,Pending,1740914673970
+vendor2,1740917636152,customer1,Dine-in,Thenthuk x1,250.0,Cancelled,1740917636152
+vendor1,1740920948827_0,shubham,Dine-in,Aesthetic Buff Momo x1,180.0,Delivered,1740920948827
+vendor1,1740920948827_1,shubham,Dine-in,FirePizza x1,450.0,Cancelled,1740920948827
+vendor1,1740924273568_0,customer4,Dine-in,Chowmein x1,120.0,Delivered,1740924273568
+vendor2,1740924273568_1,customer4,Dine-in,Dai ko Momo x2,600.0,Pending,1740924273568
+vendor2,1740931338761,customer1,Takeaway,Thenthuk x2,500.0,Accepted,1740931338761
+vendor2,1740932430931,customer1,Dine-in,Thenthuk x1,250.0,Pending,2025-03-02T22:05:30.93
+vendor2,1740932437240,customer1,Dine-in,Dai ko Momo x1,300.0,Pending,2025-03-02T22:05:37.24

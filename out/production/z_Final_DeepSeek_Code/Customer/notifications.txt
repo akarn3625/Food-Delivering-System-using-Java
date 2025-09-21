@@ -1,0 +1,25 @@
+customer2,Your balance has been topped up by 5000 credits,1740802610699
+customer2,Your order 1740887483695 has been accepted.,1740887524635
+customer2,Your order 1740890151581_0 has been accepted.,1740890190118
+customer2,Your order 1740890151581_3 has been accepted.,1740890205727
+customer2,Your order 1740890151581_1 has been declined. Your amount will be refunded.,1740890210766
+customer2,Your order 1740890151581_2 has been accepted.,1740890266559
+customer2,Your balance has been topped up by 10000 credits,1740891106929
+customer4,Your balance has been topped up by 10000 credits,1740891129299
+customer2,Your order 1740887483695 status has been updated to Preparing.,2025-03-02T14:50:22.135207500
+customer2,Your order 1740887483695 status has been updated to Ready for Pickup.,2025-03-02T14:51:14.757115400
+customer2,Your order 1740887483695 status has been updated to Out for Delivery.,2025-03-02T14:51:23.148626
+customer2,Your order 1740887483695 status has been updated to Delivered.,2025-03-02T14:51:29.159352200
+customer2,Your order 1740890151581_0 status has been updated to Delivered.,2025-03-02T14:51:52.195038100
+customer2,Your order 1740890151581_3 status has been updated to Delivered.,2025-03-02T14:52:00.322084400
+customer2,Your order 1740890151581_2 status has been updated to Preparing.,2025-03-02T14:58:58.046619400
+customer2,Your order 1740901885596_0 has been accepted.,2025-03-02T17:08:16.817895800
+customer2,Your order 1740890151581_2 status has been updated to Delivered.,2025-03-02T17:33:02.222769700
+shubham,Your credit has been topped up by $1000.,2025-03-02T18:53:20.705150800
+shubham,Your order 1740920948827_1 has been accepted.,2025-03-02T18:54:55.987347200
+shubham,Your order 1740920948827_0 has been accepted.,2025-03-02T18:55:00.178264400
+shubham,Your order 1740920948827_0 status has been updated to Preparing.,2025-03-02T18:55:21.816238200
+shubham,Your order 1740920948827_0 status has been updated to Delivered.,2025-03-02T18:55:54.417323900
+customer4,Your order 1740924273568_0 has been accepted.,2025-03-02T19:50:40.226543900
+customer4,Your order 1740924273568_0 status has been updated to Delivered.,2025-03-02T19:50:47.587580900
+customer1,Your order 1740931338761 has been accepted.,2025-03-02T21:47:57.655340400

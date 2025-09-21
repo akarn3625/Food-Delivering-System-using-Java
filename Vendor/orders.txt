@@ -1,0 +1,46 @@
+vendor1,1740887483695,customer2,Delivery,ItalianIceCream x1,1099.0,Delivered,1740887483695
+vendor1,1740888711906_0,customer1,Dine-in,Momo x3,600.0,Delivered,1740888711906
+vendor1,1740890151581_0,customer2,Dine-in,ItalianIceCream x1,999.0,Delivered,1740890151581
+vendor2,1740890151581_2,customer2,Dine-in,Thenthuk x3,750.0,Delivered,1740890151581
+vendor1,1740890151581_3,customer2,Dine-in,Chowmein x2,240.0,Delivered,1740890151581
+vendor2,1740891804429_0,customer1,Dine-in,PanCakes x1,500.0,Delivered,1740891804429
+vendor2,1740891804429_1,customer1,Dine-in,Thenthuk x1,250.0,Delivered,1740891804429
+vendor1,1740891804429_2,customer1,Dine-in,ItalianIceCream x1,999.0,Delivered,1740891804429
+vendor1,1740891804429_3,customer1,Dine-in,IcePizza x1,450.0,Cancelled,1740891804429
+vendor1,1740891804429_4,customer1,Dine-in,FirePizza x1,450.0,Cancelled,1740891804429
+vendor2,1740891804429_5,customer1,Dine-in,Chowmein x1,150.0,Cancelled,1740891804429
+vendor2,1740891804429_6,customer1,Dine-in,Dai ko Momo x1,300.0,Cancelled,1740891804429
+vendor1,1740891804429_7,customer1,Dine-in,Chowmein x1,120.0,Ready for Delivery,1740891804429
+vendor1,1740896615454_0,customer3,Dine-in,ItalianIceCream x10,9990.0,Ready for Delivery,1740896615454
+vendor1,1740896615454_1,customer3,Dine-in,ItalianIceCream x10,9990.0,Ready for Delivery,1740896615454
+vendor1,1740901885596_0,customer2,Delivery,Chowmein x1,220.0,Delivered,1740901885596
+vendor1,1740914673970_0,customer1,Dine-in,FirePizza x1,450.0,Ready for Delivery,1740914673970
+vendor1,1740914673970_1,customer1,Dine-in,IcePizza x1,450.0,Delivered,1740914673970
+vendor2,1740917636152,customer1,Dine-in,Thenthuk x1,250.0,Cancelled,1740917636152
+vendor1,1740920948827_0,shubham,Dine-in,Aesthetic Buff Momo x1,180.0,Delivered,1740920948827
+vendor1,1740920948827_1,shubham,Dine-in,FirePizza x1,450.0,Cancelled,1740920948827
+vendor1,1740924273568_0,customer4,Dine-in,Chowmein x1,120.0,Delivered,1740924273568
+vendor2,1740924273568_1,customer4,Dine-in,Dai ko Momo x2,600.0,Ready for Delivery,1740924273568
+vendor2,1740931338761,customer1,Takeaway,Thenthuk x2,500.0,Ready for Delivery,1740931338761
+vendor2,1740932430931,customer1,Dine-in,Thenthuk x1,250.0,Ready for Delivery,2025-03-02T22:05:30.93
+vendor2,1740932437240,customer1,Dine-in,Dai ko Momo x1,300.0,Ready for Delivery,2025-03-02T22:05:37.24
+vendor1,1740935640586_0,shubham,Delivery,Momo x2,500.0,Delivered,1740935640586
+vendor1,1740970911636_0,shubham,Delivery,Momo x2,500.0,Delivered,1740970911636
+vendor1,1740970931208_0,shubham,Delivery,Chowmein x1,220.0,Cancelled,1740970931208
+vendor2,1740970931208_1,shubham,Delivery,Chowmein x1,250.0,Cancelled,1740970931208
+vendor2,1740979073780_0,shubham,Dine-in,Dai ko Momo x1,300.0,Pending,2025-03-03T11:02:53.78
+vendor2,1740979073780_1,shubham,Dine-in,Chowmein x1,150.0,Ready for Delivery,2025-03-03T11:02:53.78
+vendor2,1740979073780_2,shubham,Dine-in,PanCakes x1,500.0,Ready for Delivery,2025-03-03T11:02:53.78
+vendor2,1740979073780_3,shubham,Dine-in,Thenthuk x1,250.0,Cancelled,2025-03-03T11:02:53.78
+vendor1,1740987896036_0,shubham,Delivery,Momo x2,500.0,Delivered,2025-03-03T13:29:56.03
+vendor1,1740988931172_0,shubham,Dine-in,Momo x1,200.0,Accepted,2025-03-03T13:47:11.17
+vendor1,1740988931172_1,shubham,Delivery,Momo x1,300.0,Delivered,2025-03-03T13:47:11.17
+vendor1,1740988931172_2,shubham,Delivery,Chowmein x1,220.0,Out for Delivery,2025-03-03T13:47:11.17
+vendor2,1740988931172_3,shubham,Delivery,Dai ko Momo x1,400.0,Out for Delivery,2025-03-03T13:47:11.17
+vendor2,1740988931172_4,shubham,Delivery,Chowmein x1,250.0,Ready for Delivery,2025-03-03T13:47:11.17
+vendor1,1740988931172_5,shubham,Delivery,FirePizza x1,550.0,Ready for Delivery,2025-03-03T13:47:11.17
+vendor1,1740988931172_6,shubham,Delivery,IcePizza x1,550.0,Ready for Delivery,2025-03-03T13:47:11.17
+vendor1,1740988931172_7,shubham,Delivery,ItalianIceCream x1,1099.0,Ready for Delivery,2025-03-03T13:47:11.17
+vendor2,1740988931172_8,shubham,Delivery,Thenthuk x1,350.0,Pending,2025-03-03T13:47:11.17
+vendor2,1740988931172_9,shubham,Delivery,PanCakes x1,600.0,Pending,2025-03-03T13:47:11.17
+vendor1,1740988931172_10,shubham,Delivery,Aesthetic Buff Momo x1,280.0,Ready for Delivery,2025-03-03T13:47:11.17

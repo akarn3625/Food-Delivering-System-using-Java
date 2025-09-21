@@ -1,0 +1,5 @@
+customer1,vendor1,Momo x3,4,The momoes were pretty good I will revisit for sure.,2025-03-02T19:28:15.69
+customer1,vendor2,Thenthuk x1,5,The thenthuk was just perfection. Must Visit Guys.,2025-03-02T19:30:20.24
+shubham,vendor1,Aesthetic Buff Momo x1,4,The momo was very aesthetic just as the name said. Will visit again,2025-03-02T19:56:45.58
+customer1,vendor1,ItalianIceCream x1,2,Just expensive and not good. BOOOO!!,2025-03-02T19:46:06.40
+customer4,vendor1,Chowmein x1,3,It was really good man,2025-03-02T19:57:25.71
